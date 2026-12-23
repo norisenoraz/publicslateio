@@ -33,6 +33,24 @@ void count_spaces() {
     (void)spaces;
 }
 
+void next_gosper_combination() {
+    unsigned int current = 0b00110110u;
+    unsigned int lowest = current & (0u - current);
+    unsigned int ripple = current + lowest;
+    unsigned int ones = ((ripple ^ current) >> 2) / lowest;
+    unsigned int next = ripple | ones;
+    unsigned int result = next;
+    (void)result;
+}
+
+void compute_pentagonal_number() {
+    int n = 20;
+    long long pentagonal = 1LL * n * (3 * n - 1) / 2;
+    long long generalized = 1LL * (-n) * (3 * (-n) - 1) / 2;
+    (void)pentagonal;
+    (void)generalized;
+}
+
 extern "C" int clever_ember();
 extern "C" void amber_quartz();
 extern "C" void eager_grove();
@@ -44,6 +62,8 @@ int main() {
     count_vowels();
     factorial_sum();
     count_spaces();
+    next_gosper_combination();
+    compute_pentagonal_number();
     amber_quartz();
     eager_grove();
     bright_beacon();
