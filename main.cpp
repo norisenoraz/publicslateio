@@ -84,6 +84,32 @@ void compute_pentagonal_pyramidal_number() {
     (void)formula;
 }
 
+void swap_odd_even_bits() {
+    unsigned int word = 0x9C3E5A71u;
+    unsigned int even = word & 0xAAAAAAAAu;
+    unsigned int odd = word & 0x55555555u;
+    unsigned int swapped = (even >> 1) | (odd << 1);
+    bool twice_restores = (((swapped & 0xAAAAAAAAu) >> 1) | ((swapped & 0x55555555u) << 1)) == word;
+    unsigned int result = swapped;
+    (void)twice_restores;
+    (void)result;
+}
+
+void base_conversion_decimal_to_any() {
+    long number = 100000;
+    int base = 36;
+    const std::string alphabet = "0123456789abcdefghijklmnopqrstuvwxyz";
+    std::string repr;
+    if (base >= 2 && base <= 36) {
+        long v = number;
+        do {
+            repr.insert(repr.begin(), alphabet[static_cast<std::size_t>(v % base)]);
+            v /= base;
+        } while (v > 0);
+    }
+    (void)repr;
+}
+
 extern "C" int clever_ember();
 extern "C" void amber_quartz();
 extern "C" void eager_grove();
@@ -99,6 +125,8 @@ int main() {
     compute_pentagonal_number();
     simulate_go_back_n_losses();
     compute_pentagonal_pyramidal_number();
+    swap_odd_even_bits();
+    base_conversion_decimal_to_any();
     amber_quartz();
     eager_grove();
     bright_beacon();
