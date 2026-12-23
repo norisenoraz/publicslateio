@@ -25,14 +25,6 @@ void count_spaces() {
     (void)spaces;
 }
 
-void compute_pentagonal_number() {
-    int n = 20;
-    long long pentagonal = 1LL * n * (3 * n - 1) / 2;
-    long long generalized = 1LL * (-n) * (3 * (-n) - 1) / 2;
-    (void)pentagonal;
-    (void)generalized;
-}
-
 void simulate_go_back_n_losses() {
     const int window = 4;
     const int total_frames = 10;
@@ -53,17 +45,6 @@ void simulate_go_back_n_losses() {
     }
     int result = transmissions;
     (void)result;
-}
-
-void compute_pentagonal_pyramidal_number() {
-    int n = 16;
-    long long total = 0;
-    for (int k = 1; k <= n; ++k) {
-        total += 1LL * k * (3 * k - 1) / 2;
-    }
-    long long formula = 1LL * n * n * (n + 1) / 2;
-    (void)total;
-    (void)formula;
 }
 
 void swap_odd_even_bits() {

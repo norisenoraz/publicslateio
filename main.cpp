@@ -9,9 +9,7 @@ static void run_ops() {
     square_value();
     count_vowels();
     count_spaces();
-    compute_pentagonal_number();
     simulate_go_back_n_losses();
-    compute_pentagonal_pyramidal_number();
     swap_odd_even_bits();
     base_conversion_decimal_to_any();
 }
