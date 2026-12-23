@@ -51,6 +51,39 @@ void compute_pentagonal_number() {
     (void)generalized;
 }
 
+void simulate_go_back_n_losses() {
+    const int window = 4;
+    const int total_frames = 10;
+    std::vector<int> lost_frames = {3, 7};
+    int transmissions = 0;
+    int base = 0;
+    for (int guard = 0; base < total_frames && guard < 50; ++guard) {
+        int window_end = base + window < total_frames ? base + window : total_frames;
+        int first_lost = window_end;
+        for (int f = base; f < window_end; ++f) {
+            transmissions++;
+            bool lost = false;
+            for (int l : lost_frames) if (l == f) lost = true;
+            if (lost && f < first_lost) first_lost = f;
+        }
+        for (int& l : lost_frames) if (l == first_lost) l = -1;
+        base = first_lost;
+    }
+    int result = transmissions;
+    (void)result;
+}
+
+void compute_pentagonal_pyramidal_number() {
+    int n = 16;
+    long long total = 0;
+    for (int k = 1; k <= n; ++k) {
+        total += 1LL * k * (3 * k - 1) / 2;
+    }
+    long long formula = 1LL * n * n * (n + 1) / 2;
+    (void)total;
+    (void)formula;
+}
+
 extern "C" int clever_ember();
 extern "C" void amber_quartz();
 extern "C" void eager_grove();
@@ -64,6 +97,8 @@ int main() {
     count_spaces();
     next_gosper_combination();
     compute_pentagonal_number();
+    simulate_go_back_n_losses();
+    compute_pentagonal_pyramidal_number();
     amber_quartz();
     eager_grove();
     bright_beacon();
