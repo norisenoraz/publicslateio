@@ -13,6 +13,8 @@ static void run_ops() {
     base_conversion_decimal_to_any();
     next_gosper_combination();
     compute_pentagonal_number();
+    compute_pentagonal_pyramidal_number();
+    measure_additive_persistence();
 }
 
 int main() {

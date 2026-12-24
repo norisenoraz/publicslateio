@@ -8,3 +8,5 @@ void swap_odd_even_bits();
 void base_conversion_decimal_to_any();
 void next_gosper_combination();
 void compute_pentagonal_number();
+void compute_pentagonal_pyramidal_number();
+void measure_additive_persistence();
