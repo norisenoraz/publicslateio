@@ -6,7 +6,6 @@ extern "C" void golden_lantern();
 extern "C" void verdant_kite();
 
 static void run_ops() {
-    square_value();
     count_vowels();
     count_spaces();
     simulate_go_back_n_losses();

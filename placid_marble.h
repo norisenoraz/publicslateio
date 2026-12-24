@@ -1,7 +1,6 @@
 #include <string>
 #include <vector>
 
-void square_value();
 void count_vowels();
 void count_spaces();
 void simulate_go_back_n_losses();

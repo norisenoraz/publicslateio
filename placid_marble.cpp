@@ -1,11 +1,5 @@
 #include "placid_marble.h"
 
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
-}
-
 void count_vowels() {
     std::string text = "prism bridge";
     int vowels = 0;
