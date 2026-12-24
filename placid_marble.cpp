@@ -66,3 +66,21 @@ void base_conversion_decimal_to_any() {
     }
     (void)repr;
 }
+
+void next_gosper_combination() {
+    unsigned int current = 0b00110110u;
+    unsigned int lowest = current & (0u - current);
+    unsigned int ripple = current + lowest;
+    unsigned int ones = ((ripple ^ current) >> 2) / lowest;
+    unsigned int next = ripple | ones;
+    unsigned int result = next;
+    (void)result;
+}
+
+void compute_pentagonal_number() {
+    int n = 20;
+    long long pentagonal = 1LL * n * (3 * n - 1) / 2;
+    long long generalized = 1LL * (-n) * (3 * (-n) - 1) / 2;
+    (void)pentagonal;
+    (void)generalized;
+}

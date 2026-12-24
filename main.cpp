@@ -11,6 +11,8 @@ static void run_ops() {
     simulate_go_back_n_losses();
     swap_odd_even_bits();
     base_conversion_decimal_to_any();
+    next_gosper_combination();
+    compute_pentagonal_number();
 }
 
 int main() {
