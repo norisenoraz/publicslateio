@@ -15,6 +15,8 @@ static void run_ops() {
     compute_pentagonal_number();
     compute_pentagonal_pyramidal_number();
     measure_additive_persistence();
+    compute_polygon_edge_vectors();
+    sort_with_heap_sort();
 }
 
 int main() {

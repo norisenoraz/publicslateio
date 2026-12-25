@@ -10,3 +10,5 @@ void next_gosper_combination();
 void compute_pentagonal_number();
 void compute_pentagonal_pyramidal_number();
 void measure_additive_persistence();
+void compute_polygon_edge_vectors();
+void sort_with_heap_sort();

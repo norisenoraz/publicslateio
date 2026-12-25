@@ -107,3 +107,40 @@ void measure_additive_persistence() {
     }
     (void)persistence;
 }
+
+void compute_polygon_edge_vectors() {
+    int xs[4] = {0, 3, 4, 1};
+    int ys[4] = {0, 1, 4, 3};
+    long long perimeter_sq = 0;
+    int horizontal_edges = 0;
+    for (int i = 0; i < 4; ++i) {
+        int j = (i + 1) % 4;
+        long long ex = xs[j] - xs[i];
+        long long ey = ys[j] - ys[i];
+        perimeter_sq += ex * ex + ey * ey;
+        horizontal_edges += ey == 0 ? 1 : 0;
+    }
+    long long result = perimeter_sq * 10 + horizontal_edges;
+    (void)result;
+}
+
+void sort_with_heap_sort() {
+    std::vector<int> arr = {12, 11, 13, 5, 6, 7, 1};
+    int n = static_cast<int>(arr.size());
+    auto sift = [&](int size, int root) {
+        while (true) {
+            int largest = root, l = 2 * root + 1, r = 2 * root + 2;
+            if (l < size && arr[l] > arr[largest]) largest = l;
+            if (r < size && arr[r] > arr[largest]) largest = r;
+            if (largest == root) return;
+            std::swap(arr[root], arr[largest]);
+            root = largest;
+        }
+    };
+    for (int i = n / 2 - 1; i >= 0; --i) sift(n, i);
+    for (int end = n - 1; end > 0; --end) { std::swap(arr[0], arr[end]); sift(end, 0); }
+    int inversions_like = 0;
+    for (int i = 1; i < n; ++i) if (arr[i - 1] <= arr[i]) inversions_like++;
+    int result = inversions_like * 100 + arr[0] + arr[n - 1];
+    (void)result;
+}
