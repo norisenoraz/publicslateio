@@ -17,6 +17,8 @@ static void run_ops() {
     measure_additive_persistence();
     compute_polygon_edge_vectors();
     sort_with_heap_sort();
+    split_balanced_strings_count();
+    compute_centered_hexagonal_number();
 }
 
 int main() {

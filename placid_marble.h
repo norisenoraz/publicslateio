@@ -12,3 +12,5 @@ void compute_pentagonal_pyramidal_number();
 void measure_additive_persistence();
 void compute_polygon_edge_vectors();
 void sort_with_heap_sort();
+void split_balanced_strings_count();
+void compute_centered_hexagonal_number();
