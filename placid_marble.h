@@ -7,7 +7,6 @@ void simulate_go_back_n_losses();
 void swap_odd_even_bits();
 void base_conversion_decimal_to_any();
 void compute_pentagonal_number();
-void compute_pentagonal_pyramidal_number();
 void measure_additive_persistence();
 void sort_with_heap_sort();
 void split_balanced_strings_count();

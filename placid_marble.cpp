@@ -75,17 +75,6 @@ void compute_pentagonal_number() {
     (void)generalized;
 }
 
-void compute_pentagonal_pyramidal_number() {
-    int n = 16;
-    long long total = 0;
-    for (int k = 1; k <= n; ++k) {
-        total += 1LL * k * (3 * k - 1) / 2;
-    }
-    long long formula = 1LL * n * n * (n + 1) / 2;
-    (void)total;
-    (void)formula;
-}
-
 void measure_additive_persistence() {
     long long n = 99999999999LL;
     int persistence = 0;

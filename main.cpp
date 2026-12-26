@@ -12,7 +12,6 @@ static void run_ops() {
     swap_odd_even_bits();
     base_conversion_decimal_to_any();
     compute_pentagonal_number();
-    compute_pentagonal_pyramidal_number();
     measure_additive_persistence();
     sort_with_heap_sort();
     split_balanced_strings_count();
