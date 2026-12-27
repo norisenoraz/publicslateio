@@ -16,6 +16,8 @@ static void run_ops() {
     sort_with_heap_sort();
     split_balanced_strings_count();
     compute_centered_hexagonal_number();
+    next_gosper_combination();
+    compute_pentagonal_pyramidal_number();
 }
 
 int main() {

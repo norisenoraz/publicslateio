@@ -11,3 +11,5 @@ void measure_additive_persistence();
 void sort_with_heap_sort();
 void split_balanced_strings_count();
 void compute_centered_hexagonal_number();
+void next_gosper_combination();
+void compute_pentagonal_pyramidal_number();
