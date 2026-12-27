@@ -17,6 +17,8 @@ static void run_ops() {
     split_balanced_strings_count();
     compute_centered_hexagonal_number();
     compute_pentagonal_pyramidal_number();
+    next_gosper_combination();
+    compute_polygon_edge_vectors();
 }
 
 int main() {
