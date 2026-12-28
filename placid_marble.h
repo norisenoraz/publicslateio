@@ -12,7 +12,5 @@ void sort_with_heap_sort();
 void split_balanced_strings_count();
 void compute_centered_hexagonal_number();
 void compute_pentagonal_pyramidal_number();
-void next_gosper_combination();
-void compute_polygon_edge_vectors();
 void mirror_bits_within_nibbles();
 void rotate_matrix_clockwise_ninety();
