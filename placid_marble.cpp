@@ -161,3 +161,26 @@ void compute_polygon_edge_vectors() {
     long long result = perimeter_sq * 10 + horizontal_edges;
     (void)result;
 }
+
+void mirror_bits_within_nibbles() {
+    unsigned int word = 0x1A2B3C4Du;
+    unsigned int mirrored = 0u;
+    for (unsigned int nibble = 0; nibble < 8u; ++nibble) {
+        unsigned int group = (word >> (4u * nibble)) & 0xFu;
+        unsigned int flipped = ((group & 1u) << 3) | ((group & 2u) << 1) | ((group & 4u) >> 1) | ((group & 8u) >> 3);
+        mirrored |= flipped << (4u * nibble);
+    }
+    unsigned int result = mirrored;
+    (void)result;
+}
+
+void rotate_matrix_clockwise_ninety() {
+    std::vector<std::vector<int>> m = {{5, 1, 9, 11}, {2, 4, 8, 10}, {13, 3, 6, 7}, {15, 14, 12, 16}};
+    std::size_t n = m.size();
+    for (std::size_t i = 0; i < n; ++i)
+        for (std::size_t j = i + 1; j < n; ++j) std::swap(m[i][j], m[j][i]);
+    for (std::size_t i = 0; i < n; ++i)
+        for (std::size_t l = 0, r = n - 1; l < r; ++l, --r) std::swap(m[i][l], m[i][r]);
+    int result = m[0][0] * 1000 + m[0][n - 1] * 100 + m[n - 1][0] * 10 + m[n - 1][n - 1];
+    (void)result;
+}
