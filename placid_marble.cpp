@@ -158,3 +158,29 @@ void rotate_matrix_clockwise_ninety() {
     int result = m[0][0] * 1000 + m[0][n - 1] * 100 + m[n - 1][0] * 10 + m[n - 1][n - 1];
     (void)result;
 }
+
+void next_gosper_combination() {
+    unsigned int current = 0b00110110u;
+    unsigned int lowest = current & (0u - current);
+    unsigned int ripple = current + lowest;
+    unsigned int ones = ((ripple ^ current) >> 2) / lowest;
+    unsigned int next = ripple | ones;
+    unsigned int result = next;
+    (void)result;
+}
+
+void compute_polygon_edge_vectors() {
+    int xs[4] = {0, 3, 4, 1};
+    int ys[4] = {0, 1, 4, 3};
+    long long perimeter_sq = 0;
+    int horizontal_edges = 0;
+    for (int i = 0; i < 4; ++i) {
+        int j = (i + 1) % 4;
+        long long ex = xs[j] - xs[i];
+        long long ey = ys[j] - ys[i];
+        perimeter_sq += ex * ex + ey * ey;
+        horizontal_edges += ey == 0 ? 1 : 0;
+    }
+    long long result = perimeter_sq * 10 + horizontal_edges;
+    (void)result;
+}

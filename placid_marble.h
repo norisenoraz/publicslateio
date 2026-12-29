@@ -14,3 +14,5 @@ void compute_centered_hexagonal_number();
 void compute_pentagonal_pyramidal_number();
 void mirror_bits_within_nibbles();
 void rotate_matrix_clockwise_ninety();
+void next_gosper_combination();
+void compute_polygon_edge_vectors();
