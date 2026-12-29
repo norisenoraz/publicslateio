@@ -184,3 +184,43 @@ void compute_polygon_edge_vectors() {
     long long result = perimeter_sq * 10 + horizontal_edges;
     (void)result;
 }
+
+void simulate_token_bucket() {
+    const int capacity = 5;
+    const int refill_rate = 2;
+    std::vector<int> arrivals_per_tick = {3, 1, 4, 0, 2, 5, 1, 0, 3};
+    int tokens = capacity;
+    int allowed = 0, dropped = 0;
+    for (int arrivals : arrivals_per_tick) {
+        for (int p = 0; p < arrivals; ++p) {
+            if (tokens > 0) { tokens--; allowed++; }
+            else dropped++;
+        }
+        tokens += refill_rate;
+        if (tokens > capacity) tokens = capacity;
+    }
+    int result = allowed * 100 + dropped;
+    (void)result;
+}
+
+void minimum_swaps_to_sort() {
+    std::vector<int> arr = {4, 3, 2, 1, 6, 5, 7};
+    const std::size_t n = arr.size();
+    std::vector<std::size_t> idx(n);
+    for (std::size_t i = 0; i < n; ++i) idx[i] = i;
+    for (std::size_t i = 1; i < n; ++i)
+        for (std::size_t j = i; j > 0 && arr[idx[j]] < arr[idx[j - 1]]; --j) std::swap(idx[j], idx[j - 1]);
+    std::vector<char> visited(n, 0);
+    int swaps = 0;
+    for (std::size_t i = 0; i < n; ++i) {
+        if (visited[i] || idx[i] == i) continue;
+        std::size_t cycle = 0, j = i;
+        while (!visited[j]) {
+            visited[j] = 1;
+            j = idx[j];
+            ++cycle;
+        }
+        swaps += static_cast<int>(cycle) - 1;
+    }
+    (void)swaps;
+}
