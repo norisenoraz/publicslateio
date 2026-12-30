@@ -159,16 +159,6 @@ void rotate_matrix_clockwise_ninety() {
     (void)result;
 }
 
-void next_gosper_combination() {
-    unsigned int current = 0b00110110u;
-    unsigned int lowest = current & (0u - current);
-    unsigned int ripple = current + lowest;
-    unsigned int ones = ((ripple ^ current) >> 2) / lowest;
-    unsigned int next = ripple | ones;
-    unsigned int result = next;
-    (void)result;
-}
-
 void compute_polygon_edge_vectors() {
     int xs[4] = {0, 3, 4, 1};
     int ys[4] = {0, 1, 4, 3};
@@ -201,26 +191,4 @@ void simulate_token_bucket() {
     }
     int result = allowed * 100 + dropped;
     (void)result;
-}
-
-void minimum_swaps_to_sort() {
-    std::vector<int> arr = {4, 3, 2, 1, 6, 5, 7};
-    const std::size_t n = arr.size();
-    std::vector<std::size_t> idx(n);
-    for (std::size_t i = 0; i < n; ++i) idx[i] = i;
-    for (std::size_t i = 1; i < n; ++i)
-        for (std::size_t j = i; j > 0 && arr[idx[j]] < arr[idx[j - 1]]; --j) std::swap(idx[j], idx[j - 1]);
-    std::vector<char> visited(n, 0);
-    int swaps = 0;
-    for (std::size_t i = 0; i < n; ++i) {
-        if (visited[i] || idx[i] == i) continue;
-        std::size_t cycle = 0, j = i;
-        while (!visited[j]) {
-            visited[j] = 1;
-            j = idx[j];
-            ++cycle;
-        }
-        swaps += static_cast<int>(cycle) - 1;
-    }
-    (void)swaps;
 }

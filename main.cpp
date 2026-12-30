@@ -19,10 +19,8 @@ static void run_ops() {
     compute_pentagonal_pyramidal_number();
     mirror_bits_within_nibbles();
     rotate_matrix_clockwise_ninety();
-    next_gosper_combination();
     compute_polygon_edge_vectors();
     simulate_token_bucket();
-    minimum_swaps_to_sort();
 }
 
 int main() {
