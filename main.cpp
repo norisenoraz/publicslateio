@@ -14,9 +14,7 @@ static void run_ops() {
     compute_pentagonal_number();
     measure_additive_persistence();
     sort_with_heap_sort();
-    split_balanced_strings_count();
     compute_centered_hexagonal_number();
-    compute_pentagonal_pyramidal_number();
     mirror_bits_within_nibbles();
     rotate_matrix_clockwise_ninety();
     simulate_token_bucket();

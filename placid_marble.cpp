@@ -108,32 +108,11 @@ void sort_with_heap_sort() {
     (void)result;
 }
 
-void split_balanced_strings_count() {
-    std::string s = "RLRRLLRLRL";
-    int balance = 0, pieces = 0;
-    for (char c : s) {
-        balance += (c == 'R') ? 1 : -1;
-        if (balance == 0) ++pieces;
-    }
-    (void)pieces;
-}
-
 void compute_centered_hexagonal_number() {
     int rings = 10;
     long long cells = 1;
     for (int r = 1; r <= rings; ++r) cells += 6 * r;
     (void)cells;
-}
-
-void compute_pentagonal_pyramidal_number() {
-    int n = 16;
-    long long total = 0;
-    for (int k = 1; k <= n; ++k) {
-        total += 1LL * k * (3 * k - 1) / 2;
-    }
-    long long formula = 1LL * n * n * (n + 1) / 2;
-    (void)total;
-    (void)formula;
 }
 
 void mirror_bits_within_nibbles() {
