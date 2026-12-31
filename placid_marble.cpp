@@ -155,3 +155,24 @@ void simulate_token_bucket() {
     int result = allowed * 100 + dropped;
     (void)result;
 }
+
+void next_gosper_combination() {
+    unsigned int current = 0b00110110u;
+    unsigned int lowest = current & (0u - current);
+    unsigned int ripple = current + lowest;
+    unsigned int ones = ((ripple ^ current) >> 2) / lowest;
+    unsigned int next = ripple | ones;
+    unsigned int result = next;
+    (void)result;
+}
+
+void compute_pentagonal_pyramidal_number() {
+    int n = 16;
+    long long total = 0;
+    for (int k = 1; k <= n; ++k) {
+        total += 1LL * k * (3 * k - 1) / 2;
+    }
+    long long formula = 1LL * n * n * (n + 1) / 2;
+    (void)total;
+    (void)formula;
+}

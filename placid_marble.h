@@ -13,3 +13,5 @@ void compute_centered_hexagonal_number();
 void mirror_bits_within_nibbles();
 void rotate_matrix_clockwise_ninety();
 void simulate_token_bucket();
+void next_gosper_combination();
+void compute_pentagonal_pyramidal_number();
