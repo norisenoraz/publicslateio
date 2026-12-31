@@ -18,9 +18,7 @@ static void run_ops() {
     mirror_bits_within_nibbles();
     rotate_matrix_clockwise_ninety();
     simulate_token_bucket();
-    next_gosper_combination();
     compute_pentagonal_pyramidal_number();
-    compute_polygon_edge_vectors();
     split_balanced_strings_count();
 }
 
