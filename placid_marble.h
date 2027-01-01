@@ -15,3 +15,5 @@ void rotate_matrix_clockwise_ninety();
 void simulate_token_bucket();
 void compute_pentagonal_pyramidal_number();
 void split_balanced_strings_count();
+void next_gosper_combination();
+void compute_polygon_edge_vectors();

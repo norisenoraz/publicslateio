@@ -20,6 +20,8 @@ static void run_ops() {
     simulate_token_bucket();
     compute_pentagonal_pyramidal_number();
     split_balanced_strings_count();
+    next_gosper_combination();
+    compute_polygon_edge_vectors();
 }
 
 int main() {
